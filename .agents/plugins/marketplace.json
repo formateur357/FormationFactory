@@ -1,0 +1,20 @@
+{
+  "name": "formation-factory-local",
+  "interface": {
+    "displayName": "Formation Factory Local"
+  },
+  "plugins": [
+    {
+      "name": "angular-testing-training-factory",
+      "source": {
+        "source": "local",
+        "path": "./plugins/angular-testing-training-factory"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
